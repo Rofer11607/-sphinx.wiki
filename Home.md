@@ -4,4 +4,4 @@ This application allows us to automate the creation of the payroll spreadsheet.
 
 
 ### Sections
-- [Planning](./sections/Planning.md)
+- [Planning](https://github.com/Rofer11607/sphinx/wiki/Planning)
