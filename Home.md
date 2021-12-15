@@ -4,4 +4,4 @@ This application allows us to automate the creation of the payroll spreadsheet.
 
 
 ### Sections
-- [Planning](./sections/Planning)
+- [Planning](./sections/Planning.md)
